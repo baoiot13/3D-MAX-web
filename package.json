@@ -1,0 +1,15 @@
+{
+  "name": "myelectronapp",
+  "version": "1.0.0",
+  "description": "App mo hinh 3D va Video",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Bao IoT",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.0.3",
+    "electron-packager": "^17.1.2"
+  }
+}
